@@ -2,6 +2,8 @@ ARG PHP_VERSION=8.5.13
 FROM php:${PHP_VERSION}-cli-alpine
 LABEL maintainer="Guney Can Gokoglu (@gcg)"
 
+ARG OPENSWOOLE_VERSION=26.11.1
+
 ## Build all extensions in one layer so the toolchain and -dev packages never ship;
 ## scanelf keeps only the shared libs the compiled extensions actually link against.
 RUN set -ex && \
@@ -15,7 +17,7 @@ RUN set -ex && \
     docker-php-ext-install -j$(nproc) pdo_mysql pdo_pgsql gd zip intl bcmath pcntl sockets && \
     pecl install apcu igbinary && \
     pecl install --configureoptions 'enable-redis-igbinary="yes"' redis && \
-    pecl install openswoole-26.2.0 && \
+    pecl install openswoole-${OPENSWOOLE_VERSION} && \
     docker-php-ext-enable apcu igbinary redis openswoole && \
     echo "apc.enable_cli = 1" >> /usr/local/etc/php/conf.d/docker-php-ext-apcu.ini && \
     runDeps="$(scanelf --needed --nobanner --format '%n#p' --recursive /usr/local/lib/php/extensions \

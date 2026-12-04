@@ -1,6 +1,7 @@
 PHP_VERSION ?= 8.5.13
 PHP_MINOR := $(word 1,$(subst ., ,$(PHP_VERSION))).$(word 2,$(subst ., ,$(PHP_VERSION)))
-SWOOLE_VERSION ?= v6.2.4
+OPENSWOOLE_VERSION ?= 26.11.1
+SWOOLE_VERSION ?= v6.3.0
 PLATFORMS ?= linux/amd64,linux/arm64/v8
 IMAGE_PREFIX ?= guneycan/php
 GAR_PREFIX ?= europe-west1-docker.pkg.dev/poltio-164412/php/php
@@ -20,6 +21,7 @@ all: build
 
 openswoole:
 	$(BUILD) \
+		--build-arg OPENSWOOLE_VERSION=$(OPENSWOOLE_VERSION) \
 		-t $(IMAGE_PREFIX):$(PHP_MINOR)-openswoole \
 		-t $(IMAGE_PREFIX):openswoole \
 		-t $(IMAGE_PREFIX):latest \

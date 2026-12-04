@@ -2,7 +2,7 @@
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/guneycan/php.svg?style=flat-square)](https://hub.docker.com/r/guneycan/php)
 [![PHP Version](https://img.shields.io/badge/PHP-8.5-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
-[![OpenSwoole](https://img.shields.io/badge/OpenSwoole-26.2-blue?style=flat-square)](https://openswoole.com/)
+[![OpenSwoole](https://img.shields.io/badge/OpenSwoole-26.11-blue?style=flat-square)](https://openswoole.com/)
 [![Alpine Linux](https://img.shields.io/badge/Alpine-Linux-0D597F?style=flat-square&logo=alpinelinux&logoColor=white)](https://alpinelinux.org/)
 [![Multi-Arch](https://img.shields.io/badge/Arch-amd64%20%7C%20arm64-blue?style=flat-square)](https://hub.docker.com/r/guneycan/php/tags)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -17,8 +17,8 @@ All images are compiled for both `linux/amd64` (Intel/AMD) and `linux/arm64/v8` 
 
 | Tag | Base | Description | Best For |
 |---|---|---|---|
-| `guneycan/php:8.5-openswoole`<br>`guneycan/php:openswoole`<br>`guneycan/php:latest` | `cli-alpine` | PHP 8.5 CLI + OpenSwoole 26.2 + Redis + APCu + Composer + Tini | **Laravel Octane**, async microservices, WebSocket servers |
-| `guneycan/php:8.5-swoole`<br>`guneycan/php:swoole` | `cli-alpine` | PHP 8.5 CLI + Swoole v6.2 + Redis + APCu + Composer + Tini | Fallback for Octane when OpenSwoole lags behind a PHP release; Hyperf, Mezzio |
+| `guneycan/php:8.5-openswoole`<br>`guneycan/php:openswoole`<br>`guneycan/php:latest` | `cli-alpine` | PHP 8.5 CLI + OpenSwoole 26.11 + Redis + APCu + Composer + Tini | **Laravel Octane**, async microservices, WebSocket servers |
+| `guneycan/php:8.5-swoole`<br>`guneycan/php:swoole` | `cli-alpine` | PHP 8.5 CLI + Swoole v6.3 + Redis + APCu + Composer + Tini | Fallback for Octane when OpenSwoole lags behind a PHP release; Hyperf, Mezzio |
 
 ---
 
