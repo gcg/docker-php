@@ -1,4 +1,4 @@
-ARG PHP_VERSION=8.5.13
+ARG PHP_VERSION=8.5.14
 FROM php:${PHP_VERSION}-cli-alpine
 LABEL maintainer="Guney Can Gokoglu (@gcg)"
 

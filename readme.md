@@ -110,7 +110,7 @@ make swoole
 
 ## Security & Maintenance
 
-The upstream PHP patch release is pinned via `PHP_VERSION` in the `Makefile` (and the matching `ARG` default in each Dockerfile), so builds are reproducible and never fall below a release with known CVE fixes. Bump it when a new patch lands: `make build PHP_VERSION=8.5.13`.
+The upstream PHP patch release is pinned via `PHP_VERSION` in the `Makefile` (and the matching `ARG` default in each Dockerfile), so builds are reproducible and never fall below a release with known CVE fixes. Bump it when a new patch lands: `make build PHP_VERSION=8.5.14`.
 
 ---
 
