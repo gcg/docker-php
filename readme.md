@@ -18,7 +18,7 @@ All images are compiled for both `linux/amd64` (Intel/AMD) and `linux/arm64/v8` 
 | Tag | Base | Description | Best For |
 |---|---|---|---|
 | `guneycan/php:8.6-openswoole`<br>`guneycan/php:openswoole`<br>`guneycan/php:latest` | `cli-alpine` | PHP 8.6 CLI (ZTS) + OpenSwoole 26.11 + Redis + APCu + Composer + Tini | **Laravel Octane**, async microservices, WebSocket servers |
-| `guneycan/php:8.5-swoole`<br>`guneycan/php:swoole` | `cli-alpine` | PHP 8.5 CLI + Swoole v6.2 + Redis + APCu + Composer + Tini | Fallback for Octane; Hyperf, Mezzio *(stays on PHP 8.5 until Swoole adds PHP 8.6 support)* |
+| `guneycan/php:8.5-swoole`<br>`guneycan/php:swoole` | `cli-alpine` | PHP 8.5 CLI + Swoole v6.3 + Redis + APCu + Composer + Tini | Fallback for Octane; Hyperf, Mezzio *(stays on PHP 8.5 until Swoole adds PHP 8.6 support)* |
 
 ---
 
