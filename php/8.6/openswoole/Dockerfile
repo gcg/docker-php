@@ -17,8 +17,8 @@ RUN --mount=from=ghcr.io/php/pie:bin,source=/pie,target=/usr/local/bin/pie \
         libxml2-dev gmp-dev oniguruma-dev && \
     docker-php-ext-configure gd --enable-gd --with-freetype --with-jpeg --with-webp && \
     docker-php-ext-install -j$(nproc) pdo_mysql pdo_pgsql gd zip intl bcmath pcntl sockets && \
-    # TODO: switch apcu, igbinary, phpredis back to stable tags once released with PHP 8.6 support
-    pie install -n --skip-enable-extension -j$(nproc) apcu/apcu:dev-master && \
+    pie install -n --skip-enable-extension -j$(nproc) apcu/apcu && \
+    # TODO: switch igbinary and phpredis back to stable tags once released with PHP 8.6 support
     pie install -n --skip-enable-extension -j$(nproc) igbinary/igbinary:dev-master && \
     pie install -n --skip-enable-extension -j$(nproc) phpredis/phpredis:dev-develop --enable-redis-igbinary && \
     pie install -n --skip-enable-extension -j$(nproc) openswoole/ext-openswoole:${OPENSWOOLE_VERSION} \
