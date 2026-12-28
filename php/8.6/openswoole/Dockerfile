@@ -18,9 +18,9 @@ RUN --mount=from=ghcr.io/php/pie:bin,source=/pie,target=/usr/local/bin/pie \
     docker-php-ext-configure gd --enable-gd --with-freetype --with-jpeg --with-webp && \
     docker-php-ext-install -j$(nproc) pdo_mysql pdo_pgsql gd zip intl bcmath pcntl sockets && \
     pie install -n --skip-enable-extension -j$(nproc) apcu/apcu && \
-    # TODO: switch igbinary and phpredis back to stable tags once released with PHP 8.6 support
+    # TODO: switch igbinary back to a stable tag once released with PHP 8.6 support
     pie install -n --skip-enable-extension -j$(nproc) igbinary/igbinary:dev-master && \
-    pie install -n --skip-enable-extension -j$(nproc) phpredis/phpredis:dev-develop --enable-redis-igbinary && \
+    pie install -n --skip-enable-extension -j$(nproc) phpredis/phpredis --enable-redis-igbinary && \
     pie install -n --skip-enable-extension -j$(nproc) openswoole/ext-openswoole:${OPENSWOOLE_VERSION} \
         --enable-openssl --enable-http2 --enable-sockets --enable-hook-curl && \
     docker-php-ext-enable apcu igbinary redis && \
